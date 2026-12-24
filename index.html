@@ -1,0 +1,83 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+</head>
+<body>
+    <header>
+        <h1>My Daily Tasks</h1>
+    </header>
+
+    <main>
+        <section id="task-form-section">
+            <form id="todo-form">
+                <input type="text" placeholder="Enter task title" required>
+                <input type="date" required>
+                <select>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section id="filters">
+            <button>All</button>
+            <button>Active</button>
+            <button>Completed</button>
+        </section>
+
+        <section id="task-list">
+            <ul>
+                <li class="task-item completed">
+                    <input type="checkbox" checked>
+                    <span class="title">Complete AIOU Urdu Assignment</span>
+                    <span class="priority high">High</span>
+                    <span class="due-date">2026-12-28</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+                <li class="task-item">
+                    <input type="checkbox">
+                    <span class="title">Practice HTML & CSS</span>
+                    <span class="priority medium">Medium</span>
+                    <span class="due-date">2026-12-29</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+                <li class="task-item">
+                    <input type="checkbox">
+                    <span class="title">Buy Groceries</span>
+                    <span class="priority low">Low</span>
+                    <span class="due-date">2026-12-30</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+                <li class="task-item completed">
+                    <input type="checkbox" checked>
+                    <span class="title">Check Emails</span>
+                    <span class="priority low">Low</span>
+                    <span class="due-date">2026-12-25</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+                <li class="task-item">
+                    <input type="checkbox">
+                    <span class="title">Submit DigiSkills Exercise</span>
+                    <span class="priority high">High</span>
+                    <span class="due-date">2027-01-01</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by Ali Nasir - 2026</p>
+    </footer>
+</body>
+</html>
